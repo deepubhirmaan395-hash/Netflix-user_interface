@@ -1,0 +1,40 @@
+body
+   {
+    background-image: url("banner.jpg");
+    background-size: cover;
+   }
+
+   .Search-box{
+    margin:15px 0;
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    width: 100%;
+}
+
+.Search-box input{
+    width:500px;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+}
+
+.Search-box button{
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    /* background:red;
+    color:white; */
+    cursor:pointer;
+    width: 100px;
+    
+}
+.logout-btn:hover{
+    background-color: red;
+    color:white;
+}
+footer {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+}

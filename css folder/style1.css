@@ -1,0 +1,81 @@
+*
+{
+    padding: 0;
+    margin: 0;
+}
+
+
+body
+{ 
+    background-color: black;
+    background-size: cover;
+}
+
+div
+{
+    height: 300px;
+    width: 600px;
+    background-color: rgba(216, 231, 249, 0.357);
+    border: 4px solid black;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h1
+{
+    color: white;
+    font-size: 60px;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.sign-up-box{
+    width: 350px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    color: white;
+}
+
+.sign-up-box h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.sign-up-box input{
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background: #333;
+    color: rgb(170, 0, 0);
+}
+
+.sign-up-box button{
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    /* background: red; */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sign-up-box p{
+    text-align: center;
+}
+
+.sign-up-box a{
+    color: white;
+    text-decoration: none;
+}
+.sign-up-box a:hover{
+    text-decoration: underline;
+}
